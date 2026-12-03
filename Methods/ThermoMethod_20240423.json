@@ -1,0 +1,1377 @@
+{
+  "kind": "peak-layer-extractor-method",
+  "version": 2,
+  "name": "ThermoMethod_20240423",
+  "unit": "ng/mL",
+  "calibration": {
+    "mode": "through_zero",
+    "weight": "1/x"
+  },
+  "settings": {
+    "start": null,
+    "end": null,
+    "smoothing": null,
+    "lamba": 10000000000.0,
+    "prominence_percent": 1.0,
+    "height_percent": 10.0,
+    "variation": null,
+    "sigma_min": null,
+    "sigma_max": null,
+    "sigma_center": null,
+    "gamma_min": null,
+    "gamma_max": null,
+    "gamma_center": null,
+    "fronted": false,
+    "single_peak": true
+  },
+  "levels": [
+    {
+      "name": "L1",
+      "concentration": 10.0
+    },
+    {
+      "name": "L2",
+      "concentration": 6.0
+    },
+    {
+      "name": "L3",
+      "concentration": 4.0
+    },
+    {
+      "name": "L4",
+      "concentration": 2.0
+    },
+    {
+      "name": "L5",
+      "concentration": 0.5
+    },
+    {
+      "name": "L6",
+      "concentration": 0.2
+    },
+    {
+      "name": "L7",
+      "concentration": 0.1
+    },
+    {
+      "name": "L8",
+      "concentration": 0.05
+    },
+    {
+      "name": "L9",
+      "concentration": 0.02
+    },
+    {
+      "name": "LQC",
+      "concentration": 0.15
+    },
+    {
+      "name": "MQC",
+      "concentration": 1.0
+    },
+    {
+      "name": "HQC",
+      "concentration": 5.0
+    }
+  ],
+  "analytes": [
+    {
+      "name": "- SRM SIC 269,144.9 (Q1 269 > Q3 144.9)",
+      "channel": {
+        "label": "- SRM SIC 269,144.9 (Q1 269 > Q3 144.9)",
+        "index": 1
+      },
+      "internal_standard": {
+        "label": "- SRM SIC 272,148 (Q1 272 > Q3 148)",
+        "index": 5
+      },
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "- SRM SIC 269,159 (Q1 269 > Q3 159)",
+      "channel": {
+        "label": "- SRM SIC 269,159 (Q1 269 > Q3 159)",
+        "index": 2
+      },
+      "internal_standard": {
+        "label": "- SRM SIC 272,148 (Q1 272 > Q3 148)",
+        "index": 5
+      },
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "- SRM SIC 271,145.15 (Q1 271 > Q3 145.15)",
+      "channel": {
+        "label": "- SRM SIC 271,145.15 (Q1 271 > Q3 145.15)",
+        "index": 3
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "- SRM SIC 271,182.65 (Q1 271 > Q3 182.65)",
+      "channel": {
+        "label": "- SRM SIC 271,182.65 (Q1 271 > Q3 182.65)",
+        "index": 4
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "- SRM SIC 272,148 (Q1 272 > Q3 148)",
+      "channel": {
+        "label": "- SRM SIC 272,148 (Q1 272 > Q3 148)",
+        "index": 5
+      },
+      "internal_standard": {
+        "label": "- SRM SIC 272,148 (Q1 272 > Q3 148)",
+        "index": 5
+      },
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "- SRM SIC 277.133,186.05 (Q1 277.133 > Q3 186.05)",
+      "channel": {
+        "label": "- SRM SIC 277.133,186.05 (Q1 277.133 > Q3 186.05)",
+        "index": 6
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "- SRM SIC 287.2,145.25 (Q1 287.2 > Q3 145.25)",
+      "channel": {
+        "label": "- SRM SIC 287.2,145.25 (Q1 287.2 > Q3 145.25)",
+        "index": 7
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "- SRM SIC 287.2,171.3 (Q1 287.2 > Q3 171.3)",
+      "channel": {
+        "label": "- SRM SIC 287.2,171.3 (Q1 287.2 > Q3 171.3)",
+        "index": 8
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "- SRM SIC 290.167,173.08 (Q1 290.167 > Q3 173.08)",
+      "channel": {
+        "label": "- SRM SIC 290.167,173.08 (Q1 290.167 > Q3 173.08)",
+        "index": 9
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "- SRM SIC 330.983,303.25 (Q1 330.983 > Q3 303.25)",
+      "channel": {
+        "label": "- SRM SIC 330.983,303.25 (Q1 330.983 > Q3 303.25)",
+        "index": 10
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "- SRM SIC 330.983,313.2 (Q1 330.983 > Q3 313.2)",
+      "channel": {
+        "label": "- SRM SIC 330.983,313.2 (Q1 330.983 > Q3 313.2)",
+        "index": 11
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "- SRM SIC 335.2,289.1 (Q1 335.2 > Q3 289.1)",
+      "channel": {
+        "label": "- SRM SIC 335.2,289.1 (Q1 335.2 > Q3 289.1)",
+        "index": 12
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "- SRM SIC 359.127,189.05 (Q1 359.127 > Q3 189.05)",
+      "channel": {
+        "label": "- SRM SIC 359.127,189.05 (Q1 359.127 > Q3 189.05)",
+        "index": 13
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "- SRM SIC 359.127,271.217 (Q1 359.127 > Q3 271.217)",
+      "channel": {
+        "label": "- SRM SIC 359.127,271.217 (Q1 359.127 > Q3 271.217)",
+        "index": 14
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "- SRM SIC 359.127,331.3 (Q1 359.127 > Q3 331.3)",
+      "channel": {
+        "label": "- SRM SIC 359.127,331.3 (Q1 359.127 > Q3 331.3)",
+        "index": 15
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "- SRM SIC 361.25,189.133 (Q1 361.25 > Q3 189.133)",
+      "channel": {
+        "label": "- SRM SIC 361.25,189.133 (Q1 361.25 > Q3 189.133)",
+        "index": 16
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "- SRM SIC 361.25,331.3 (Q1 361.25 > Q3 331.3)",
+      "channel": {
+        "label": "- SRM SIC 361.25,331.3 (Q1 361.25 > Q3 331.3)",
+        "index": 17
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "- SRM SIC 365.25,190.133 (Q1 365.25 > Q3 190.133)",
+      "channel": {
+        "label": "- SRM SIC 365.25,190.133 (Q1 365.25 > Q3 190.133)",
+        "index": 18
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "- SRM SIC 367.15,79.883 (Q1 367.15 > Q3 79.883)",
+      "channel": {
+        "label": "- SRM SIC 367.15,79.883 (Q1 367.15 > Q3 79.883)",
+        "index": 19
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "- SRM SIC 367.15,96.883 (Q1 367.15 > Q3 96.883)",
+      "channel": {
+        "label": "- SRM SIC 367.15,96.883 (Q1 367.15 > Q3 96.883)",
+        "index": 20
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "- SRM SIC 367.167,194.1 (Q1 367.167 > Q3 194.1)",
+      "channel": {
+        "label": "- SRM SIC 367.167,194.1 (Q1 367.167 > Q3 194.1)",
+        "index": 21
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "- SRM SIC 373.15,97.883 (Q1 373.15 > Q3 97.883)",
+      "channel": {
+        "label": "- SRM SIC 373.15,97.883 (Q1 373.15 > Q3 97.883)",
+        "index": 22
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 271.1,253.217 (Q1 271.1 > Q3 253.217)",
+      "channel": {
+        "label": "SRM SIC 271.1,253.217 (Q1 271.1 > Q3 253.217)",
+        "index": 23
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 277.2,219.22 (Q1 277.2 > Q3 219.22)",
+      "channel": {
+        "label": "SRM SIC 277.2,219.22 (Q1 277.2 > Q3 219.22)",
+        "index": 24
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 287.167,96.883 (Q1 287.167 > Q3 96.883)",
+      "channel": {
+        "label": "SRM SIC 287.167,96.883 (Q1 287.167 > Q3 96.883)",
+        "index": 25
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 287.167,108.883 (Q1 287.167 > Q3 108.883)",
+      "channel": {
+        "label": "SRM SIC 287.167,108.883 (Q1 287.167 > Q3 108.883)",
+        "index": 26
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 289.167,97.05 (Q1 289.167 > Q3 97.05)",
+      "channel": {
+        "label": "SRM SIC 289.167,97.05 (Q1 289.167 > Q3 97.05)",
+        "index": 27
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 289.167,109.05 (Q1 289.167 > Q3 109.05)",
+      "channel": {
+        "label": "SRM SIC 289.167,109.05 (Q1 289.167 > Q3 109.05)",
+        "index": 28
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 289.2,271.217 (Q1 289.2 > Q3 271.217)",
+      "channel": {
+        "label": "SRM SIC 289.2,271.217 (Q1 289.2 > Q3 271.217)",
+        "index": 29
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 290.23,100.1 (Q1 290.23 > Q3 100.1)",
+      "channel": {
+        "label": "SRM SIC 290.23,100.1 (Q1 290.23 > Q3 100.1)",
+        "index": 30
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 291.067,90.983 (Q1 291.067 > Q3 90.983)",
+      "channel": {
+        "label": "SRM SIC 291.067,90.983 (Q1 291.067 > Q3 90.983)",
+        "index": 31
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 291.067,255.25 (Q1 291.067 > Q3 255.25)",
+      "channel": {
+        "label": "SRM SIC 291.067,255.25 (Q1 291.067 > Q3 255.25)",
+        "index": 32
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 292.3,97.117 (Q1 292.3 > Q3 97.117)",
+      "channel": {
+        "label": "SRM SIC 292.3,97.117 (Q1 292.3 > Q3 97.117)",
+        "index": 33
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 294.27,258.212 (Q1 294.27 > Q3 258.212)",
+      "channel": {
+        "label": "SRM SIC 294.27,258.212 (Q1 294.27 > Q3 258.212)",
+        "index": 34
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 299,158.68 (Q1 299 > Q3 158.68)",
+      "channel": {
+        "label": "SRM SIC 299,158.68 (Q1 299 > Q3 158.68)",
+        "index": 35
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 315.167,79.05 (Q1 315.167 > Q3 79.05)",
+      "channel": {
+        "label": "SRM SIC 315.167,79.05 (Q1 315.167 > Q3 79.05)",
+        "index": 36
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 315.167,109.05 (Q1 315.167 > Q3 109.05)",
+      "channel": {
+        "label": "SRM SIC 315.167,109.05 (Q1 315.167 > Q3 109.05)",
+        "index": 37
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 317.27,91.19 (Q1 317.27 > Q3 91.19)",
+      "channel": {
+        "label": "SRM SIC 317.27,91.19 (Q1 317.27 > Q3 91.19)",
+        "index": 38
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 317.27,281.15 (Q1 317.27 > Q3 281.15)",
+      "channel": {
+        "label": "SRM SIC 317.27,281.15 (Q1 317.27 > Q3 281.15)",
+        "index": 39
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 321.3,159.18 (Q1 321.3 > Q3 159.18)",
+      "channel": {
+        "label": "SRM SIC 321.3,159.18 (Q1 321.3 > Q3 159.18)",
+        "index": 40
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 324.33,100.028 (Q1 324.33 > Q3 100.028)",
+      "channel": {
+        "label": "SRM SIC 324.33,100.028 (Q1 324.33 > Q3 100.028)",
+        "index": 41
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 331.167,97.05 (Q1 331.167 > Q3 97.05)",
+      "channel": {
+        "label": "SRM SIC 331.167,97.05 (Q1 331.167 > Q3 97.05)",
+        "index": 42
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 331.167,109.05 (Q1 331.167 > Q3 109.05)",
+      "channel": {
+        "label": "SRM SIC 331.167,109.05 (Q1 331.167 > Q3 109.05)",
+        "index": 43
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 331.183,97.217 (Q1 331.183 > Q3 97.217)",
+      "channel": {
+        "label": "SRM SIC 331.183,97.217 (Q1 331.183 > Q3 97.217)",
+        "index": 44
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 331.183,108.717 (Q1 331.183 > Q3 108.717)",
+      "channel": {
+        "label": "SRM SIC 331.183,108.717 (Q1 331.183 > Q3 108.717)",
+        "index": 45
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 339.319,100.151 (Q1 339.319 > Q3 100.151)",
+      "channel": {
+        "label": "SRM SIC 339.319,100.151 (Q1 339.319 > Q3 100.151)",
+        "index": 46
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 347.167,90.967 (Q1 347.167 > Q3 90.967)",
+      "channel": {
+        "label": "SRM SIC 347.167,90.967 (Q1 347.167 > Q3 90.967)",
+        "index": 47
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 347.167,121.05 (Q1 347.167 > Q3 121.05)",
+      "channel": {
+        "label": "SRM SIC 347.167,121.05 (Q1 347.167 > Q3 121.05)",
+        "index": 48
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 347.183,96.8 (Q1 347.183 > Q3 96.8)",
+      "channel": {
+        "label": "SRM SIC 347.183,96.8 (Q1 347.183 > Q3 96.8)",
+        "index": 49
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 347.183,109.05 (Q1 347.183 > Q3 109.05)",
+      "channel": {
+        "label": "SRM SIC 347.183,109.05 (Q1 347.183 > Q3 109.05)",
+        "index": 50
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 347.217,121.05 (Q1 347.217 > Q3 121.05)",
+      "channel": {
+        "label": "SRM SIC 347.217,121.05 (Q1 347.217 > Q3 121.05)",
+        "index": 51
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 347.217,311.133 (Q1 347.217 > Q3 311.133)",
+      "channel": {
+        "label": "SRM SIC 347.217,311.133 (Q1 347.217 > Q3 311.133)",
+        "index": 52
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 351.3,333.1 (Q1 351.3 > Q3 333.1)",
+      "channel": {
+        "label": "SRM SIC 351.3,333.1 (Q1 351.3 > Q3 333.1)",
+        "index": 53
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 352.308,113.155 (Q1 352.308 > Q3 113.155)",
+      "channel": {
+        "label": "SRM SIC 352.308,113.155 (Q1 352.308 > Q3 113.155)",
+        "index": 54
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 355.3,319.3 (Q1 355.3 > Q3 319.3)",
+      "channel": {
+        "label": "SRM SIC 355.3,319.3 (Q1 355.3 > Q3 319.3)",
+        "index": 55
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 361.167,90.967 (Q1 361.167 > Q3 90.967)",
+      "channel": {
+        "label": "SRM SIC 361.167,90.967 (Q1 361.167 > Q3 90.967)",
+        "index": 56
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 361.167,163.05 (Q1 361.167 > Q3 163.05)",
+      "channel": {
+        "label": "SRM SIC 361.167,163.05 (Q1 361.167 > Q3 163.05)",
+        "index": 57
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 361.183,91.067 (Q1 361.183 > Q3 91.067)",
+      "channel": {
+        "label": "SRM SIC 361.183,91.067 (Q1 361.183 > Q3 91.067)",
+        "index": 58
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 361.183,315.05 (Q1 361.183 > Q3 315.05)",
+      "channel": {
+        "label": "SRM SIC 361.183,315.05 (Q1 361.183 > Q3 315.05)",
+        "index": 59
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 361.183,343.217 (Q1 361.183 > Q3 343.217)",
+      "channel": {
+        "label": "SRM SIC 361.183,343.217 (Q1 361.183 > Q3 343.217)",
+        "index": 60
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 363.1,121.05 (Q1 363.1 > Q3 121.05)",
+      "channel": {
+        "label": "SRM SIC 363.1,121.05 (Q1 363.1 > Q3 121.05)",
+        "index": 61
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 363.1,128.3 (Q1 363.1 > Q3 128.3)",
+      "channel": {
+        "label": "SRM SIC 363.1,128.3 (Q1 363.1 > Q3 128.3)",
+        "index": 62
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 366.3,124.1 (Q1 366.3 > Q3 124.1)",
+      "channel": {
+        "label": "SRM SIC 366.3,124.1 (Q1 366.3 > Q3 124.1)",
+        "index": 63
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 369.183,351.217 (Q1 369.183 > Q3 351.217)",
+      "channel": {
+        "label": "SRM SIC 369.183,351.217 (Q1 369.183 > Q3 351.217)",
+        "index": 64
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 369.334,169.217 (Q1 369.334 > Q3 169.217)",
+      "channel": {
+        "label": "SRM SIC 369.334,169.217 (Q1 369.334 > Q3 169.217)",
+        "index": 65
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 377.283,313.217 (Q1 377.283 > Q3 313.217)",
+      "channel": {
+        "label": "SRM SIC 377.283,313.217 (Q1 377.283 > Q3 313.217)",
+        "index": 66
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 377.283,341.217 (Q1 377.283 > Q3 341.217)",
+      "channel": {
+        "label": "SRM SIC 377.283,341.217 (Q1 377.283 > Q3 341.217)",
+        "index": 67
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 379.25,267.217 (Q1 379.25 > Q3 267.217)",
+      "channel": {
+        "label": "SRM SIC 379.25,267.217 (Q1 379.25 > Q3 267.217)",
+        "index": 68
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 379.25,285.2 (Q1 379.25 > Q3 285.2)",
+      "channel": {
+        "label": "SRM SIC 379.25,285.2 (Q1 379.25 > Q3 285.2)",
+        "index": 69
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 383.25,271.3 (Q1 383.25 > Q3 271.3)",
+      "channel": {
+        "label": "SRM SIC 383.25,271.3 (Q1 383.25 > Q3 271.3)",
+        "index": 70
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 504,156 (Q1 504 > Q3 156)",
+      "channel": {
+        "label": "SRM SIC 504,156 (Q1 504 > Q3 156)",
+        "index": 71
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 504,171 (Q1 504 > Q3 171)",
+      "channel": {
+        "label": "SRM SIC 504,171 (Q1 504 > Q3 171)",
+        "index": 72
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 506,156 (Q1 506 > Q3 156)",
+      "channel": {
+        "label": "SRM SIC 506,156 (Q1 506 > Q3 156)",
+        "index": 73
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 506,171 (Q1 506 > Q3 171)",
+      "channel": {
+        "label": "SRM SIC 506,171 (Q1 506 > Q3 171)",
+        "index": 74
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 507,171 (Q1 507 > Q3 171)",
+      "channel": {
+        "label": "SRM SIC 507,171 (Q1 507 > Q3 171)",
+        "index": 75
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 512,171 (Q1 512 > Q3 171)",
+      "channel": {
+        "label": "SRM SIC 512,171 (Q1 512 > Q3 171)",
+        "index": 76
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 522,156.05 (Q1 522 > Q3 156.05)",
+      "channel": {
+        "label": "SRM SIC 522,156.05 (Q1 522 > Q3 156.05)",
+        "index": 77
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 522,171 (Q1 522 > Q3 171)",
+      "channel": {
+        "label": "SRM SIC 522,171 (Q1 522 > Q3 171)",
+        "index": 78
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC 525,171 (Q1 525 > Q3 171)",
+      "channel": {
+        "label": "SRM SIC 525,171 (Q1 525 > Q3 171)",
+        "index": 79
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    }
+  ],
+  "samples": [
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\202411.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\202412.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\EQC.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\HOQ-1.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\HOQ-2.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\HOQ-3.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\HOQ-4.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\HOQ-5.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\HOQ-6.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\HQC.mzML",
+      "role": "qc",
+      "level": "HQC"
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\LLOQ-1.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\LLOQ-2.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\LLOQ-3.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\LLOQ-4.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\LLOQ-5.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\LLOQ-6.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\LOQ-1.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\LOQ-2.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\LOQ-3.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\LOQ-4.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\LOQ-5.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\LOQ-6.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\LQC.mzML",
+      "role": "qc",
+      "level": "LQC"
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\MOQ-1.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\MOQ-2.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\MOQ-3.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\MOQ-4.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\MOQ-5.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\MOQ-6.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\MQC.mzML",
+      "role": "qc",
+      "level": "MQC"
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\QC-20-4day2.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\QC-4-4day3.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\QC-80-4day1.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\QC-sw-4day4.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\Sample-011-H1.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\Sample-011-H2.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\Sample-011-L.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\Sample-011.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\Sample-012-L.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\Sample-012.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\Sample-1.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\Sample-2.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\Sample001.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\W1.mzML",
+      "role": "standard",
+      "level": "L1"
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\W2.mzML",
+      "role": "standard",
+      "level": "L2"
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\W3.mzML",
+      "role": "standard",
+      "level": "L3"
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\W4.mzML",
+      "role": "standard",
+      "level": "L4"
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\W5.mzML",
+      "role": "standard",
+      "level": "L5"
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\W6.mzML",
+      "role": "standard",
+      "level": "L6"
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\W7.mzML",
+      "role": "standard",
+      "level": "L7"
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\W8.mzML",
+      "role": "standard",
+      "level": "L8"
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\W9.mzML",
+      "role": "standard",
+      "level": "L9"
+    }
+  ]
+}

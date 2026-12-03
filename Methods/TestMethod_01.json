@@ -1,0 +1,810 @@
+{
+  "kind": "peak-layer-extractor-method",
+  "version": 2,
+  "name": "TestMethod_01",
+  "unit": "ng/mL",
+  "calibration": {
+    "mode": "linear",
+    "weight": "1/x"
+  },
+  "settings": {
+    "start": null,
+    "end": null,
+    "smoothing": null,
+    "lamba": 10000000000.0,
+    "prominence_percent": 1.0,
+    "height_percent": 10.0,
+    "variation": null,
+    "sigma_min": null,
+    "sigma_max": null,
+    "sigma_center": null,
+    "gamma_min": null,
+    "gamma_max": null,
+    "gamma_center": null,
+    "fronted": false,
+    "single_peak": true
+  },
+  "levels": [
+    {
+      "name": "L1",
+      "concentration": 1.0
+    },
+    {
+      "name": "L2",
+      "concentration": 5.0
+    },
+    {
+      "name": "L3",
+      "concentration": 10.0
+    }
+  ],
+  "analytes": [
+    {
+      "name": "His(1) (Q1 212.2 > Q3 110.1)",
+      "channel": {
+        "label": "His(1) (Q1 212.2 > Q3 110.1)",
+        "index": 2
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "Gly(1) (Q1 132.3 > Q3 76.3)",
+      "channel": {
+        "label": "Gly(1) (Q1 132.3 > Q3 76.3)",
+        "index": 3
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "Hpro(1) (Q1 186.4 > Q3 84.2)",
+      "channel": {
+        "label": "Hpro(1) (Q1 186.4 > Q3 84.2)",
+        "index": 4
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "Hpro(2) (Q1 186.4 > Q3 130.3)",
+      "channel": {
+        "label": "Hpro(2) (Q1 186.4 > Q3 130.3)",
+        "index": 5
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "Met(1) (Q1 206.3 > Q3 104.3)",
+      "channel": {
+        "label": "Met(1) (Q1 206.3 > Q3 104.3)",
+        "index": 6
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "Asp(2) (Q1 246.3 > Q3 88.2)",
+      "channel": {
+        "label": "Asp(2) (Q1 246.3 > Q3 88.2)",
+        "index": 7
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "Ala_1 (Q1 146.4 > Q3 44.2)",
+      "channel": {
+        "label": "Ala_1 (Q1 146.4 > Q3 44.2)",
+        "index": 8
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "Trp(1) (Q1 261.3 > Q3 244.4)",
+      "channel": {
+        "label": "Trp(1) (Q1 261.3 > Q3 244.4)",
+        "index": 9
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "Asn(1) (Q1 189.3 > Q3 144.3)",
+      "channel": {
+        "label": "Asn(1) (Q1 189.3 > Q3 144.3)",
+        "index": 10
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "Tyr(2) (Q1 238.3 > Q3 221.3)",
+      "channel": {
+        "label": "Tyr(2) (Q1 238.3 > Q3 221.3)",
+        "index": 11
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "Phe(1) (Q1 222.6 > Q3 120.3)",
+      "channel": {
+        "label": "Phe(1) (Q1 222.6 > Q3 120.3)",
+        "index": 12
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "Arg(1) (Q1 231.6 > Q3 70.3)",
+      "channel": {
+        "label": "Arg(1) (Q1 231.6 > Q3 70.3)",
+        "index": 13
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "Ile(1) (Q1 188.4 > Q3 86.3)",
+      "channel": {
+        "label": "Ile(1) (Q1 188.4 > Q3 86.3)",
+        "index": 14
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "Glu(1) (Q1 204.6 > Q3 84.2)",
+      "channel": {
+        "label": "Glu(1) (Q1 204.6 > Q3 84.2)",
+        "index": 15
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "Thr(1) (Q1 176.3 > Q3 74.2)",
+      "channel": {
+        "label": "Thr(1) (Q1 176.3 > Q3 74.2)",
+        "index": 16
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "Lys(1) (Q1 203.5 > Q3 130.2)",
+      "channel": {
+        "label": "Lys(1) (Q1 203.5 > Q3 130.2)",
+        "index": 17
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "Lys(2) (Q1 186.3 > Q3 84.2)",
+      "channel": {
+        "label": "Lys(2) (Q1 186.3 > Q3 84.2)",
+        "index": 18
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "Ser(1) (Q1 162.3 > Q3 60.2)",
+      "channel": {
+        "label": "Ser(1) (Q1 162.3 > Q3 60.2)",
+        "index": 19
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "Val(1) (Q1 174.3 > Q3 72.3)",
+      "channel": {
+        "label": "Val(1) (Q1 174.3 > Q3 72.3)",
+        "index": 20
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "Pro(1) (Q1 172.6 > Q3 70.2)",
+      "channel": {
+        "label": "Pro(1) (Q1 172.6 > Q3 70.2)",
+        "index": 21
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "Hyp(2) (Q1 188.6 > Q3 86.1)",
+      "channel": {
+        "label": "Hyp(2) (Q1 188.6 > Q3 86.1)",
+        "index": 22
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "Cit(2) (Q1 232.5 > Q3 70.3)",
+      "channel": {
+        "label": "Cit(2) (Q1 232.5 > Q3 70.3)",
+        "index": 23
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "Harg(1) (Q1 245.6 > Q3 84.2)",
+      "channel": {
+        "label": "Harg(1) (Q1 245.6 > Q3 84.2)",
+        "index": 24
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "bAla_1 (Q1 146 > Q3 61.1)",
+      "channel": {
+        "label": "bAla_1 (Q1 146 > Q3 61.1)",
+        "index": 25
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "GABA(1) (Q1 160.6 > Q3 87.2)",
+      "channel": {
+        "label": "GABA(1) (Q1 160.6 > Q3 87.2)",
+        "index": 26
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "Sar(1) (Q1 146.3 > Q3 100.2)",
+      "channel": {
+        "label": "Sar(1) (Q1 146.3 > Q3 100.2)",
+        "index": 27
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "Orn(1) (Q1 189.4 > Q3 70.2)",
+      "channel": {
+        "label": "Orn(1) (Q1 189.4 > Q3 70.2)",
+        "index": 28
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "Abu(1) (Q1 160 > Q3 58.1)",
+      "channel": {
+        "label": "Abu(1) (Q1 160 > Q3 58.1)",
+        "index": 29
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "1MHis(1) (Q1 226.3 > Q3 124.3)",
+      "channel": {
+        "label": "1MHis(1) (Q1 226.3 > Q3 124.3)",
+        "index": 30
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "3MHis(2) (Q1 226.3 > Q3 96.2)",
+      "channel": {
+        "label": "3MHis(2) (Q1 226.3 > Q3 96.2)",
+        "index": 31
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "6AHC(2) (Q1 189.3 > Q3 97.3)",
+      "channel": {
+        "label": "6AHC(2) (Q1 189.3 > Q3 97.3)",
+        "index": 32
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "KC(1) (Q1 265.2 > Q3 136.2)",
+      "channel": {
+        "label": "KC(1) (Q1 265.2 > Q3 136.2)",
+        "index": 33
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "Aad(1) (Q1 218 > Q3 98.3)",
+      "channel": {
+        "label": "Aad(1) (Q1 218 > Q3 98.3)",
+        "index": 34
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "bAib(1) (Q1 160 > Q3 86.2)",
+      "channel": {
+        "label": "bAib(1) (Q1 160 > Q3 86.2)",
+        "index": 35
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "Gln (Q1 203 > Q3 83.6)",
+      "channel": {
+        "label": "Gln (Q1 203 > Q3 83.6)",
+        "index": 36
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "Car (Q1 283.3 > Q3 109.7)",
+      "channel": {
+        "label": "Car (Q1 283.3 > Q3 109.7)",
+        "index": 37
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "Hcit (Q1 245.9 > Q3 126.9)",
+      "channel": {
+        "label": "Hcit (Q1 245.9 > Q3 126.9)",
+        "index": 38
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "13C6, 15N3-His (Q1 221 > Q3 118.1)",
+      "channel": {
+        "label": "13C6, 15N3-His (Q1 221 > Q3 118.1)",
+        "index": 39
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "13C2, 15N-Gly (Q1 135 > Q3 79.2)",
+      "channel": {
+        "label": "13C2, 15N-Gly (Q1 135 > Q3 79.2)",
+        "index": 40
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "13C5, 15N-Met (Q1 212 > Q3 109)",
+      "channel": {
+        "label": "13C5, 15N-Met (Q1 212 > Q3 109)",
+        "index": 41
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "13C4, 15N-Asp (Q1 251 > Q3 148)",
+      "channel": {
+        "label": "13C4, 15N-Asp (Q1 251 > Q3 148)",
+        "index": 42
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "13C4, 15N-Asp (Q1 251 > Q3 92)",
+      "channel": {
+        "label": "13C4, 15N-Asp (Q1 251 > Q3 92)",
+        "index": 43
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "13C3, 15N-Ala (Q1 150 > Q3 47.3)",
+      "channel": {
+        "label": "13C3, 15N-Ala (Q1 150 > Q3 47.3)",
+        "index": 44
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "13C9, 15N-Tyr (Q1 248 > Q3 145)",
+      "channel": {
+        "label": "13C9, 15N-Tyr (Q1 248 > Q3 145)",
+        "index": 45
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "13C9, 15N-Phe (Q1 232 > Q3 129.3)",
+      "channel": {
+        "label": "13C9, 15N-Phe (Q1 232 > Q3 129.3)",
+        "index": 46
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "13C6, 15N4-Arg (Q1 241.6 > Q3 75.3)",
+      "channel": {
+        "label": "13C6, 15N4-Arg (Q1 241.6 > Q3 75.3)",
+        "index": 47
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "13C6, 15N-Ile (Q1 195 > Q3 92)",
+      "channel": {
+        "label": "13C6, 15N-Ile (Q1 195 > Q3 92)",
+        "index": 48
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "13C5, 15N-Glu (Q1 210 > Q3 89.1)",
+      "channel": {
+        "label": "13C5, 15N-Glu (Q1 210 > Q3 89.1)",
+        "index": 49
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "13C4, 15N-Thr (Q1 181 > Q3 78.2)",
+      "channel": {
+        "label": "13C4, 15N-Thr (Q1 181 > Q3 78.2)",
+        "index": 50
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "13C6, 15N2-Lys (Q1 193 > Q3 90.2)",
+      "channel": {
+        "label": "13C6, 15N2-Lys (Q1 193 > Q3 90.2)",
+        "index": 51
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "13C3, 15N-Ser (Q1 166 > Q3 63.1)",
+      "channel": {
+        "label": "13C3, 15N-Ser (Q1 166 > Q3 63.1)",
+        "index": 52
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "13C5, 15N-Val (Q1 180 > Q3 77.4)",
+      "channel": {
+        "label": "13C5, 15N-Val (Q1 180 > Q3 77.4)",
+        "index": 53
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "13C5, 15N-Pro (Q1 178 > Q3 75.1)",
+      "channel": {
+        "label": "13C5, 15N-Pro (Q1 178 > Q3 75.1)",
+        "index": 54
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "3MHis_2 (Q1 226.4 > Q3 197)",
+      "channel": {
+        "label": "3MHis_2 (Q1 226.4 > Q3 197)",
+        "index": 55
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "Orn-d7 (Q1 196.4 > Q3 77.2)",
+      "channel": {
+        "label": "Orn-d7 (Q1 196.4 > Q3 77.2)",
+        "index": 56
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    }
+  ],
+  "samples": [
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\sciex\\AA-20230828__1da3e8620f\\AA-20230828-W0.mzML",
+      "role": "standard",
+      "level": "L1"
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\sciex\\AA-20230828__1da3e8620f\\AA-20230828-W1.mzML",
+      "role": "standard",
+      "level": "L1"
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\sciex\\AA-20230828__1da3e8620f\\AA-20230828-W2.mzML",
+      "role": "standard",
+      "level": "L1"
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\sciex\\AA-20230828__1da3e8620f\\AA-20230828-W3.mzML",
+      "role": "standard",
+      "level": "L1"
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\sciex\\AA-20230828__1da3e8620f\\AA-20230828-W4.mzML",
+      "role": "standard",
+      "level": "L1"
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\sciex\\AA-20230828__1da3e8620f\\AA-20230828-W5.mzML",
+      "role": "standard",
+      "level": "L1"
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\sciex\\AA-20230828__1da3e8620f\\AA-20230828-W6.mzML",
+      "role": "standard",
+      "level": "L1"
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\sciex\\AA-20230828__1da3e8620f\\AA-20230828-W7.mzML",
+      "role": "standard",
+      "level": "L1"
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\sciex\\AA-20230828__1da3e8620f\\AA-20230828-W8.mzML",
+      "role": "standard",
+      "level": "L1"
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\sciex\\AA-20230828__1da3e8620f\\AA-20230828-W9.mzML",
+      "role": "standard",
+      "level": "L1"
+    }
+  ]
+}

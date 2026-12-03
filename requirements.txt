@@ -1,0 +1,26 @@
+# Install everything with:
+#   python -m pip install -r requirements.txt
+#
+# The same file works on Windows, macOS and Linux. The Windows-only packages
+# at the bottom are marked with sys_platform and are skipped automatically on
+# macOS/Linux, where charts open in the default browser instead.
+lmfit>=1.3.2
+matplotlib>=3.9.2
+numpy>=2.1
+pandas>=2.2.3
+plotly>=5.20
+pybaselines>=1.1.0
+pynumpress>=0.0.10
+pyteomics>=4.7
+scipy>=1.14.1
+seaborn>=0.13.2
+
+# Windows only: draws the plotly charts inside the Peak Layer eXtractor window
+# through Microsoft's WebView2 (the Edge engine). Without these packages the
+# charts open in the default browser and everything else works as before.
+#
+# pywebview is held below 5.3 because tkwebview2 3.5.0 uses the browser
+# objects those releases expose; newer releases renamed them.
+pythonnet>=3.0; sys_platform == "win32"
+pywebview>=5.0,<5.3; sys_platform == "win32"
+tkwebview2>=3.5.0; sys_platform == "win32"

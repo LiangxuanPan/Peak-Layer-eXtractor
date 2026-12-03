@@ -1,0 +1,676 @@
+{
+  "kind": "peak-layer-extractor-method",
+  "version": 2,
+  "name": "TestMethod_02",
+  "unit": "ng/mL",
+  "calibration": {
+    "mode": "linear",
+    "weight": "1/x"
+  },
+  "settings": {
+    "start": null,
+    "end": null,
+    "smoothing": null,
+    "lamba": 10000000000.0,
+    "prominence_percent": 1.0,
+    "height_percent": 10.0,
+    "variation": null,
+    "sigma_min": null,
+    "sigma_max": null,
+    "sigma_center": null,
+    "gamma_min": null,
+    "gamma_max": null,
+    "gamma_center": null,
+    "fronted": false,
+    "single_peak": true
+  },
+  "levels": [
+    {
+      "name": "L1",
+      "concentration": 1.0
+    },
+    {
+      "name": "L2",
+      "concentration": 5.0
+    },
+    {
+      "name": "L3",
+      "concentration": 10.0
+    }
+  ],
+  "analytes": [
+    {
+      "name": "SRM SIC Q1=303.9 Q3=137.1 function=1 offset=0 (Q1 303.9 > Q3 137.1)",
+      "channel": {
+        "label": "SRM SIC Q1=303.9 Q3=137.1 function=1 offset=0 (Q1 303.9 > Q3 137.1)",
+        "index": 1
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC Q1=304 Q3=105.1 function=1 offset=1 (Q1 304 > Q3 105.1)",
+      "channel": {
+        "label": "SRM SIC Q1=304 Q3=105.1 function=1 offset=1 (Q1 304 > Q3 105.1)",
+        "index": 2
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC Q1=308.9 Q3=142.1 function=1 offset=2 (Q1 308.9 > Q3 142.1)",
+      "channel": {
+        "label": "SRM SIC Q1=308.9 Q3=142.1 function=1 offset=2 (Q1 308.9 > Q3 142.1)",
+        "index": 3
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC Q1=309 Q3=105.1 function=1 offset=3 (Q1 309 > Q3 105.1)",
+      "channel": {
+        "label": "SRM SIC Q1=309 Q3=105.1 function=1 offset=3 (Q1 309 > Q3 105.1)",
+        "index": 4
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC Q1=320.1 Q3=105.1 function=2 offset=0 (Q1 320.1 > Q3 105.1)",
+      "channel": {
+        "label": "SRM SIC Q1=320.1 Q3=105.1 function=2 offset=0 (Q1 320.1 > Q3 105.1)",
+        "index": 5
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC Q1=320.1 Q3=181.1 function=2 offset=1 (Q1 320.1 > Q3 181.1)",
+      "channel": {
+        "label": "SRM SIC Q1=320.1 Q3=181.1 function=2 offset=1 (Q1 320.1 > Q3 181.1)",
+        "index": 6
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC Q1=323.1 Q3=184.1 function=2 offset=2 (Q1 323.1 > Q3 184.1)",
+      "channel": {
+        "label": "SRM SIC Q1=323.1 Q3=184.1 function=2 offset=2 (Q1 323.1 > Q3 184.1)",
+        "index": 7
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC Q1=374 Q3=105.1 function=3 offset=0 (Q1 374 > Q3 105.1)",
+      "channel": {
+        "label": "SRM SIC Q1=374 Q3=105.1 function=3 offset=0 (Q1 374 > Q3 105.1)",
+        "index": 8
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC Q1=377 Q3=105.1 function=3 offset=1 (Q1 377 > Q3 105.1)",
+      "channel": {
+        "label": "SRM SIC Q1=377 Q3=105.1 function=3 offset=1 (Q1 377 > Q3 105.1)",
+        "index": 9
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC Q1=376 Q3=105.1 function=4 offset=0 (Q1 376 > Q3 105.1)",
+      "channel": {
+        "label": "SRM SIC Q1=376 Q3=105.1 function=4 offset=0 (Q1 376 > Q3 105.1)",
+        "index": 10
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC Q1=376 Q3=151.2 function=4 offset=1 (Q1 376 > Q3 151.2)",
+      "channel": {
+        "label": "SRM SIC Q1=376 Q3=151.2 function=4 offset=1 (Q1 376 > Q3 151.2)",
+        "index": 11
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC Q1=380 Q3=105.1 function=4 offset=2 (Q1 380 > Q3 105.1)",
+      "channel": {
+        "label": "SRM SIC Q1=380 Q3=105.1 function=4 offset=2 (Q1 380 > Q3 105.1)",
+        "index": 12
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC Q1=406 Q3=105.1 function=5 offset=0 (Q1 406 > Q3 105.1)",
+      "channel": {
+        "label": "SRM SIC Q1=406 Q3=105.1 function=5 offset=0 (Q1 406 > Q3 105.1)",
+        "index": 13
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC Q1=409 Q3=105.1 function=5 offset=1 (Q1 409 > Q3 105.1)",
+      "channel": {
+        "label": "SRM SIC Q1=409 Q3=105.1 function=5 offset=1 (Q1 409 > Q3 105.1)",
+        "index": 14
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC Q1=464 Q3=105.1 function=6 offset=0 (Q1 464 > Q3 105.1)",
+      "channel": {
+        "label": "SRM SIC Q1=464 Q3=105.1 function=6 offset=0 (Q1 464 > Q3 105.1)",
+        "index": 15
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC Q1=464 Q3=342.2 function=6 offset=1 (Q1 464 > Q3 342.2)",
+      "channel": {
+        "label": "SRM SIC Q1=464 Q3=342.2 function=6 offset=1 (Q1 464 > Q3 342.2)",
+        "index": 16
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC Q1=470 Q3=105.1 function=6 offset=2 (Q1 470 > Q3 105.1)",
+      "channel": {
+        "label": "SRM SIC Q1=470 Q3=105.1 function=6 offset=2 (Q1 470 > Q3 105.1)",
+        "index": 17
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC Q1=466.05 Q3=241.2 function=7 offset=0 (Q1 466.05 > Q3 241.2)",
+      "channel": {
+        "label": "SRM SIC Q1=466.05 Q3=241.2 function=7 offset=0 (Q1 466.05 > Q3 241.2)",
+        "index": 18
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC Q1=470.1 Q3=245.2 function=7 offset=1 (Q1 470.1 > Q3 245.2)",
+      "channel": {
+        "label": "SRM SIC Q1=470.1 Q3=245.2 function=7 offset=1 (Q1 470.1 > Q3 245.2)",
+        "index": 19
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC Q1=496 Q3=105.1 function=8 offset=0 (Q1 496 > Q3 105.1)",
+      "channel": {
+        "label": "SRM SIC Q1=496 Q3=105.1 function=8 offset=0 (Q1 496 > Q3 105.1)",
+        "index": 20
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC Q1=496 Q3=356.2 function=8 offset=1 (Q1 496 > Q3 356.2)",
+      "channel": {
+        "label": "SRM SIC Q1=496 Q3=356.2 function=8 offset=1 (Q1 496 > Q3 356.2)",
+        "index": 21
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "SRM SIC Q1=502 Q3=105.1 function=8 offset=2 (Q1 502 > Q3 105.1)",
+      "channel": {
+        "label": "SRM SIC Q1=502 Q3=105.1 function=8 offset=2 (Q1 502 > Q3 105.1)",
+        "index": 22
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    }
+  ],
+  "samples": [
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0001.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0002.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0003.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0004.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0005.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0006.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0007.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0008.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0009.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0010.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0011.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0012.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0013.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0014.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0015.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0016.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0017.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0018.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0019.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0020.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0021.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0022.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0023.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0024.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0025.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0026.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0027.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0028.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0029.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0030.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0031.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0032.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0033.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0034.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0035.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0036.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0037.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0038.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0039.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0040.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0041.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0042.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0043.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0044.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0045.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0046.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0047.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0048.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0049.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0050.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0051.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0052.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0053.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0054.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0055.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0056.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0057.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0058.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0059.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0060.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0061.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0062.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0063.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0064.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0065.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0066.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0069.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0079.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\waters\\20260427__0c760bca6f\\20260427_CAs_  D0080.mzML",
+      "role": "unknown",
+      "level": ""
+    }
+  ]
+}

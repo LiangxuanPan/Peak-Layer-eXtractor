@@ -1,0 +1,1331 @@
+{
+  "kind": "peak-layer-extractor-method",
+  "version": 2,
+  "name": "Method",
+  "unit": "ng/mL",
+  "calibration": {
+    "mode": "linear",
+    "weight": "1/x"
+  },
+  "settings": {
+    "start": null,
+    "end": null,
+    "smoothing": null,
+    "lamba": 10000000000.0,
+    "prominence_percent": 1.0,
+    "height_percent": 10.0,
+    "variation": null,
+    "sigma_min": null,
+    "sigma_max": null,
+    "sigma_center": null,
+    "gamma_min": null,
+    "gamma_max": null,
+    "gamma_center": null,
+    "fronted": false,
+    "single_peak": true
+  },
+  "levels": [
+    {
+      "name": "L1",
+      "concentration": 10.0
+    },
+    {
+      "name": "L2",
+      "concentration": 6.0
+    },
+    {
+      "name": "L3",
+      "concentration": 4.0
+    },
+    {
+      "name": "L4",
+      "concentration": 2.0
+    },
+    {
+      "name": "L5",
+      "concentration": 0.5
+    },
+    {
+      "name": "L6",
+      "concentration": 0.2
+    },
+    {
+      "name": "L7",
+      "concentration": 0.1
+    },
+    {
+      "name": "L8",
+      "concentration": 0.05
+    },
+    {
+      "name": "L9",
+      "concentration": 0.02
+    },
+    {
+      "name": "LQC",
+      "concentration": 5.0
+    },
+    {
+      "name": "MQC",
+      "concentration": 1.0
+    },
+    {
+      "name": "HQC",
+      "concentration": 0.15
+    }
+  ],
+  "analytes": [
+    {
+      "name": "E1",
+      "channel": {
+        "label": "E1 (Q1 269 > Q3 144.9)",
+        "index": 1
+      },
+      "internal_standard": null,
+      "start": 6.2,
+      "end": 6.5,
+      "is_start": null,
+      "is_end": null,
+      "settings": {
+        "start": 6.2,
+        "end": 6.5,
+        "smoothing": null,
+        "lamba": 10000000000.0,
+        "prominence_percent": 1.0,
+        "height_percent": 10.0,
+        "variation": 0.01669,
+        "sigma_min": 0.2,
+        "sigma_max": 5.0,
+        "sigma_center": 1.0,
+        "gamma_min": 0.2,
+        "gamma_max": 5.0,
+        "gamma_center": 1.0,
+        "fronted": false,
+        "single_peak": false
+      }
+    },
+    {
+      "name": "E1 (2)",
+      "channel": {
+        "label": "E1 (Q1 269 > Q3 159)",
+        "index": 2
+      },
+      "internal_standard": null,
+      "start": 6.4,
+      "end": 6.5,
+      "is_start": null,
+      "is_end": null,
+      "settings": {
+        "start": 6.4,
+        "end": 6.5,
+        "smoothing": null,
+        "lamba": 10000000000.0,
+        "prominence_percent": 1.0,
+        "height_percent": 10.0,
+        "variation": 0.01669,
+        "sigma_min": 0.2,
+        "sigma_max": 5.0,
+        "sigma_center": 1.0,
+        "gamma_min": 0.2,
+        "gamma_max": 5.0,
+        "gamma_center": 1.0,
+        "fronted": false,
+        "single_peak": false
+      }
+    },
+    {
+      "name": "E2",
+      "channel": {
+        "label": "E2 (Q1 271 > Q3 145.15)",
+        "index": 3
+      },
+      "internal_standard": null,
+      "start": 6.4,
+      "end": 6.5,
+      "is_start": null,
+      "is_end": null,
+      "settings": {
+        "start": 6.4,
+        "end": 6.5,
+        "smoothing": null,
+        "lamba": 10000000000.0,
+        "prominence_percent": 1.0,
+        "height_percent": 10.0,
+        "variation": 0.01252,
+        "sigma_min": 0.2,
+        "sigma_max": 5.0,
+        "sigma_center": 1.0,
+        "gamma_min": 0.2,
+        "gamma_max": 5.0,
+        "gamma_center": 1.0,
+        "fronted": false,
+        "single_peak": false
+      }
+    },
+    {
+      "name": "E2 (2)",
+      "channel": {
+        "label": "E2 (Q1 271 > Q3 182.65)",
+        "index": 4
+      },
+      "internal_standard": null,
+      "start": 5.2,
+      "end": 5.6,
+      "is_start": null,
+      "is_end": null,
+      "settings": {
+        "start": 5.2,
+        "end": 5.6,
+        "smoothing": null,
+        "lamba": 10000000000.0,
+        "prominence_percent": 1.0,
+        "height_percent": 10.0,
+        "variation": 0.0125,
+        "sigma_min": 0.2,
+        "sigma_max": 5.0,
+        "sigma_center": 1.0,
+        "gamma_min": 0.2,
+        "gamma_max": 5.0,
+        "gamma_center": 1.0,
+        "fronted": false,
+        "single_peak": false
+      }
+    },
+    {
+      "name": "E1-IS",
+      "channel": {
+        "label": "E1-IS (Q1 272 > Q3 148)",
+        "index": 5
+      },
+      "internal_standard": null,
+      "start": 5.81,
+      "end": 6.2,
+      "is_start": null,
+      "is_end": null,
+      "settings": {
+        "start": 5.81,
+        "end": 6.2,
+        "smoothing": null,
+        "lamba": 10000000000.0,
+        "prominence_percent": 1.0,
+        "height_percent": 10.0,
+        "variation": 0.0125,
+        "sigma_min": 0.2,
+        "sigma_max": 5.0,
+        "sigma_center": 1.0,
+        "gamma_min": 0.2,
+        "gamma_max": 5.0,
+        "gamma_center": 1.0,
+        "fronted": false,
+        "single_peak": false
+      }
+    },
+    {
+      "name": "E2-IS",
+      "channel": {
+        "label": "E2-IS (Q1 277.133 > Q3 186.05)",
+        "index": 6
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "E3",
+      "channel": {
+        "label": "E3 (Q1 287.2 > Q3 145.25)",
+        "index": 7
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "E3 (2)",
+      "channel": {
+        "label": "E3 (Q1 287.2 > Q3 171.3)",
+        "index": 8
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "E3-IS",
+      "channel": {
+        "label": "E3-IS (Q1 290.167 > Q3 173.08)",
+        "index": 9
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "17-OHP-Neg",
+      "channel": {
+        "label": "17-OHP-Neg (Q1 330.983 > Q3 303.25)",
+        "index": 10
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "17-OHP-Neg (2)",
+      "channel": {
+        "label": "17-OHP-Neg (Q1 330.983 > Q3 313.2)",
+        "index": 11
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "17-OHP-NEG-IS",
+      "channel": {
+        "label": "17-OHP-NEG-IS (Q1 335.2 > Q3 289.1)",
+        "index": 12
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "ALDS-NEG",
+      "channel": {
+        "label": "ALDS-NEG (Q1 359.127 > Q3 189.05)",
+        "index": 13
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "ALDS-NEG (2)",
+      "channel": {
+        "label": "ALDS-NEG (Q1 359.127 > Q3 271.217)",
+        "index": 14
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "ALDS-NEG (3)",
+      "channel": {
+        "label": "ALDS-NEG (Q1 359.127 > Q3 331.3)",
+        "index": 15
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "18-OHB",
+      "channel": {
+        "label": "18-OHB (Q1 361.25 > Q3 189.133)",
+        "index": 16
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "18-OHB (2)",
+      "channel": {
+        "label": "18-OHB (Q1 361.25 > Q3 331.3)",
+        "index": 17
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "18-OHB-IS",
+      "channel": {
+        "label": "18-OHB-IS (Q1 365.25 > Q3 190.133)",
+        "index": 18
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "DHEAS",
+      "channel": {
+        "label": "DHEAS (Q1 367.15 > Q3 79.883)",
+        "index": 19
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "DHEAS (2)",
+      "channel": {
+        "label": "DHEAS (Q1 367.15 > Q3 96.883)",
+        "index": 20
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "ALDS-NEG-IS",
+      "channel": {
+        "label": "ALDS-NEG-IS (Q1 367.167 > Q3 194.1)",
+        "index": 21
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "DHEAS-IS",
+      "channel": {
+        "label": "DHEAS-IS (Q1 373.15 > Q3 97.883)",
+        "index": 22
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "DHEA-1",
+      "channel": {
+        "label": "DHEA-1 (Q1 271.1 > Q3 253.217)",
+        "index": 23
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "DHEA-IS",
+      "channel": {
+        "label": "DHEA-IS (Q1 277.2 > Q3 219.22)",
+        "index": 24
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "A4",
+      "channel": {
+        "label": "A4 (Q1 287.167 > Q3 96.883)",
+        "index": 25
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "A4 (2)",
+      "channel": {
+        "label": "A4 (Q1 287.167 > Q3 108.883)",
+        "index": 26
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "TTST",
+      "channel": {
+        "label": "TTST (Q1 289.167 > Q3 97.05)",
+        "index": 27
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "TTST (2)",
+      "channel": {
+        "label": "TTST (Q1 289.167 > Q3 109.05)",
+        "index": 28
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "DHEA",
+      "channel": {
+        "label": "DHEA (Q1 289.2 > Q3 271.217)",
+        "index": 29
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "A4-IS",
+      "channel": {
+        "label": "A4-IS (Q1 290.23 > Q3 100.1)",
+        "index": 30
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "DHT",
+      "channel": {
+        "label": "DHT (Q1 291.067 > Q3 90.983)",
+        "index": 31
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "DHT (2)",
+      "channel": {
+        "label": "DHT (Q1 291.067 > Q3 255.25)",
+        "index": 32
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "TTST-IS",
+      "channel": {
+        "label": "TTST-IS (Q1 292.3 > Q3 97.117)",
+        "index": 33
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "DHT-IS",
+      "channel": {
+        "label": "DHT-IS (Q1 294.27 > Q3 258.212)",
+        "index": 34
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "PREGN-2",
+      "channel": {
+        "label": "PREGN-2 (Q1 299 > Q3 158.68)",
+        "index": 35
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "PG",
+      "channel": {
+        "label": "PG (Q1 315.167 > Q3 79.05)",
+        "index": 36
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "PG (2)",
+      "channel": {
+        "label": "PG (Q1 315.167 > Q3 109.05)",
+        "index": 37
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "PREGN",
+      "channel": {
+        "label": "PREGN (Q1 317.27 > Q3 91.19)",
+        "index": 38
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "PREGN (2)",
+      "channel": {
+        "label": "PREGN (Q1 317.27 > Q3 281.15)",
+        "index": 39
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "PREGN-IS",
+      "channel": {
+        "label": "PREGN-IS (Q1 321.3 > Q3 159.18)",
+        "index": 40
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "PG-IS",
+      "channel": {
+        "label": "PG-IS (Q1 324.33 > Q3 100.028)",
+        "index": 41
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "DOC",
+      "channel": {
+        "label": "DOC (Q1 331.167 > Q3 97.05)",
+        "index": 42
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "DOC (2)",
+      "channel": {
+        "label": "DOC (Q1 331.167 > Q3 109.05)",
+        "index": 43
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "OHPG",
+      "channel": {
+        "label": "OHPG (Q1 331.183 > Q3 97.217)",
+        "index": 44
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "OHPG (2)",
+      "channel": {
+        "label": "OHPG (Q1 331.183 > Q3 108.717)",
+        "index": 45
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "OHPG-IS",
+      "channel": {
+        "label": "OHPG-IS (Q1 339.319 > Q3 100.151)",
+        "index": 46
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "CORTC",
+      "channel": {
+        "label": "CORTC (Q1 347.167 > Q3 90.967)",
+        "index": 47
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "CORTC (2)",
+      "channel": {
+        "label": "CORTC (Q1 347.167 > Q3 121.05)",
+        "index": 48
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "11-DC",
+      "channel": {
+        "label": "11-DC (Q1 347.183 > Q3 96.8)",
+        "index": 49
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "11-DC (2)",
+      "channel": {
+        "label": "11-DC (Q1 347.183 > Q3 109.05)",
+        "index": 50
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "21-DC",
+      "channel": {
+        "label": "21-DC (Q1 347.217 > Q3 121.05)",
+        "index": 51
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "21-DC (2)",
+      "channel": {
+        "label": "21-DC (Q1 347.217 > Q3 311.133)",
+        "index": 52
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "CORTC-IS",
+      "channel": {
+        "label": "CORTC-IS (Q1 351.3 > Q3 333.1)",
+        "index": 53
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "11-DC-IS",
+      "channel": {
+        "label": "11-DC-IS (Q1 352.308 > Q3 113.155)",
+        "index": 54
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "21-DC-IS",
+      "channel": {
+        "label": "21-DC-IS (Q1 355.3 > Q3 319.3)",
+        "index": 55
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "CO",
+      "channel": {
+        "label": "CO (Q1 361.167 > Q3 90.967)",
+        "index": 56
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "CO (2)",
+      "channel": {
+        "label": "CO (Q1 361.167 > Q3 163.05)",
+        "index": 57
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "ALDS",
+      "channel": {
+        "label": "ALDS (Q1 361.183 > Q3 91.067)",
+        "index": 58
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "ALDS (2)",
+      "channel": {
+        "label": "ALDS (Q1 361.183 > Q3 315.05)",
+        "index": 59
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "ALDS (3)",
+      "channel": {
+        "label": "ALDS (Q1 361.183 > Q3 343.217)",
+        "index": 60
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "CORT",
+      "channel": {
+        "label": "CORT (Q1 363.1 > Q3 121.05)",
+        "index": 61
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "CORT (2)",
+      "channel": {
+        "label": "CORT (Q1 363.1 > Q3 128.3)",
+        "index": 62
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "CORT-IS",
+      "channel": {
+        "label": "CORT-IS (Q1 366.3 > Q3 124.1)",
+        "index": 63
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "ALD-IS",
+      "channel": {
+        "label": "ALD-IS (Q1 369.183 > Q3 351.217)",
+        "index": 64
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "CO-IS",
+      "channel": {
+        "label": "CO-IS (Q1 369.334 > Q3 169.217)",
+        "index": 65
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "18-OXOF",
+      "channel": {
+        "label": "18-OXOF (Q1 377.283 > Q3 313.217)",
+        "index": 66
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "18-OXOF (2)",
+      "channel": {
+        "label": "18-OXOF (Q1 377.283 > Q3 341.217)",
+        "index": 67
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "18-OHF",
+      "channel": {
+        "label": "18-OHF (Q1 379.25 > Q3 267.217)",
+        "index": 68
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "18-OHF (2)",
+      "channel": {
+        "label": "18-OHF (Q1 379.25 > Q3 285.2)",
+        "index": 69
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    },
+    {
+      "name": "18-OHF-IS",
+      "channel": {
+        "label": "18-OHF-IS (Q1 383.25 > Q3 271.3)",
+        "index": 70
+      },
+      "internal_standard": null,
+      "start": null,
+      "end": null,
+      "is_start": null,
+      "is_end": null,
+      "settings": null
+    }
+  ],
+  "samples": [
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\EQC.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\HOQ-1.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\HOQ-2.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\HOQ-3.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\HOQ-4.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\HOQ-5.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\HOQ-6.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\HQC.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\LLOQ-1.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\LLOQ-2.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\LLOQ-3.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\LLOQ-4.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\LLOQ-5.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\LLOQ-6.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\LOQ-1.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\LOQ-2.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\LOQ-3.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\LOQ-4.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\LOQ-5.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\LOQ-6.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\LQC.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\MOQ-1.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\MOQ-2.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\MOQ-3.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\MOQ-4.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\MOQ-5.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\MOQ-6.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\MQC.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\person-serum.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\QC-20-4day2.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\QC-4-4day3.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\QC-80-4day1.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\QC-sw-4day4.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\Sample-011-H1.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\Sample-011-H2.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\Sample-011-L.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\Sample-011.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\Sample-012-L.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\Sample-012.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\Sample-1.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\Sample-2.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\Sample001.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\w0.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\W1.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\W2.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\W3.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\W4.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\W5.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\W6.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\W7.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\W8.mzML",
+      "role": "unknown",
+      "level": ""
+    },
+    {
+      "path": "C:\\Users\\DELL\\AppData\\Local\\PeakLayerExtractor\\mzML\\thermo\\Thermo__1bd31f23b7\\W9.mzML",
+      "role": "unknown",
+      "level": ""
+    }
+  ]
+}
