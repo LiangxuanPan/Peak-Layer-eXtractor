@@ -1,6 +1,9 @@
-# Local experimental and instrument data (raw files, mzML and generated caches)
-Data/
-Results/
+# Keep experimental data and generated results in the repository.
+# Data/
+# Results/
+
+# Exclude project blog materials from the repository.
+blog/
 
 # Python caches and local environments
 __pycache__/
