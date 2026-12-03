@@ -1,0 +1,160 @@
+
+Parameters for E:\AA.PRO\ACQUDB\Hcys-20211015.EXP
+
+Data Processing:
+SIR / MRM Chromatogram Spike Removal	ON
+SIR / MRM Smoothing		OFF
+Smoothing window size (scans)	3
+Number of smooths		2
+
+
+Prescan Statistics:
+Initial Average Intensity	0.0005
+Initial Average Std Dev		0.0945
+Bunch Zero Level		0.0000
+Bunch Std Dev			0.0000
+Bunch Threshold			0.0000
+Spike Removal Std Dev		0.0000
+
+
+Method Events:
+Initial Stop Flow:	No Change
+Initial Switch 2:	No Change
+Initial Switch 3:	No Change
+Initial Switch 4:	No Change
+Initial Infusion:	No Change
+Initial Flow State:	LC
+Initial Flow Rate:	5
+Initial Reservoir:	No Action
+API Probe Delay Temp:	20
+Initial Refill:		No Action
+Timed Events Enabled
+Event	Time(Sec)	Name		Action
+
+
+Source Information:
+Type - ESI
+Status - Option Connector Disconnected
+
+Ion Count Threshold:	3000.0000
+
+Instrument Parameters - Function 1:
+Parameter File - E:\AA.pro\ACQUDB\Drug 30_20191210.IPR
+Polarity	ES+
+Calibration	Static 2
+Capillary (kV)	2.70
+Cone (V)	30.00
+RF (V)	2.50
+Extractor (V)	3.00
+Source Temperature (°C)	150
+Desolvation Temperature (°C)	450
+Cone Gas Flow (L/Hr)	50
+Desolvation Gas Flow (L/Hr)	900
+Collision Gas Flow (mL/Min)	ON
+LM 1 Resolution	15.00
+HM 1 Resolution	15.00
+Ion Energy 1	0.50
+MS Mode Entrance	1.00
+MS Mode Collision Energy	3.00
+MS Mode Exit	1.00
+MSMS Mode Entrance	1.00
+MSMS Mode Collision Energy	20.00
+MSMS Mode Exit	1.00
+LM 2 Resolution	15.00
+HM 2 Resolution	15.00
+Ion Energy 2	1.00
+Gas On MS Mode Entrance	30.00
+Gas On MS Mode Exit	30.00
+Gas On MSMS Mode Entrance	1.00
+Gas On MSMS Mode Exit	1.00
+Gas Off MS Mode Entrance	30.00
+Gas Off MS Mode Exit	30.00
+Gas Off MSMS Mode Entrance	30.00
+Gas Off MSMS Mode Exit	30.00
+Gain	1.00
+Active Reservoir	B
+Cone Energy Ramp :Disabled
+Probe Temperature Ramp :Disabled
+
+Instrument Parameters - Function 2:
+Parameter File - E:\AA.pro\ACQUDB\Drug 30_20191210.IPR
+Polarity	ES+
+Calibration	Static 2
+Capillary (kV)	2.70
+Cone (V)	30.00
+RF (V)	2.50
+Extractor (V)	3.00
+Source Temperature (°C)	150
+Desolvation Temperature (°C)	450
+Cone Gas Flow (L/Hr)	50
+Desolvation Gas Flow (L/Hr)	900
+Collision Gas Flow (mL/Min)	ON
+LM 1 Resolution	15.00
+HM 1 Resolution	15.00
+Ion Energy 1	0.50
+MS Mode Entrance	1.00
+MS Mode Collision Energy	3.00
+MS Mode Exit	1.00
+MSMS Mode Entrance	1.00
+MSMS Mode Collision Energy	20.00
+MSMS Mode Exit	1.00
+LM 2 Resolution	15.00
+HM 2 Resolution	15.00
+Ion Energy 2	1.00
+Gas On MS Mode Entrance	30.00
+Gas On MS Mode Exit	30.00
+Gas On MSMS Mode Entrance	1.00
+Gas On MSMS Mode Exit	1.00
+Gas Off MS Mode Entrance	30.00
+Gas Off MS Mode Exit	30.00
+Gas Off MSMS Mode Entrance	30.00
+Gas Off MSMS Mode Exit	30.00
+Gain	1.00
+Active Reservoir	B
+Cone Energy Ramp :Disabled
+Probe Temperature Ramp :Disabled
+
+
+Engineers Settings:
+MS1 Low Mass Position      	527
+MS1 High Mass Position     	273
+MS1 Low Mass Resolution    	507
+MS1 High Mass Resolution   	1712
+MS1 Resolution Linearity   	808
+MS1 High Mass DC Balance   	0.10
+MS1 DC Polarity            	Negative
+MS2 Low Mass Position      	545
+MS2 High Mass Position     	248
+MS2 Low Mass Resolution    	505
+MS2 High Mass Resolution   	1604
+MS2 Resolution Linearity   	794
+MS2 High Mass DC Balance   	0.00
+MS2 DC Polarity            	Positive
+HM RF Lens Correction + 	0.00
+HM RF Lens Correction - 	0.00
+
+
+   Instrument Readbacks   
+Capillary (kV)	2.72
+Cone (V)	26.13
+Extractor (V)	4.64
+Source Temperature (°C)	149
+Desolvation Temperature (°C)	447
+Cone Gas Flow (L/Hr)	50
+Desolvation Gas Flow (L/Hr)	899
+Collision Gas Flow (mL/Min)	ON
+
+
+Inter-scan delays:
+Automatic Mode
+MS 1 Delay Table:
+         R     delay
+<=   2.000     0.003
+<=   3.000     0.005
+<=   5.000     0.007
+<=   7.000     0.009
+>    7.000     0.010
+MS 2 Delay Table:
+         R     delay
+<=  30.000     0.003
+>   30.000     0.005

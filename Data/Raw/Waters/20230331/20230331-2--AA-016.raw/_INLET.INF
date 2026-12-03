@@ -1,0 +1,132 @@
+
+ACE Experimental Record
+
+
+Inlet Method File: e:\aa.pro\acqudb\hcys--20211027
+
+---------------------   Run method parameters   ----------------
+
+-- PUMP --
+
+Waters Acquity SDS
+ Run Time: 3.50 min
+ Comment:  
+ Solvent Selection A: A1 
+ Solvent Selection B: B1 
+ Low Pressure Limit: 0 psi
+ High Pressure Limit: 15000 psi
+ Solvent Name A: Water + 0.1 % formic acid 
+ Solvent Name B: Acetonitrile + 0.1 % formic acid 
+ Switch 1: No Change 
+ Switch 2: No Change 
+ Switch 3: No Change 
+ Seal Wash: 5.0 min
+ Chart Out 1: System Pressure 
+ Chart Out 2: %B 
+ System Pressure Data Channel: No 
+ Flow Rate Data Channel: No 
+ %A Data Channel: No 
+ %B Data Channel: No 
+ Primary A Pressure Data Channel: No 
+ Accumulator A Pressure Data Channel: No 
+ Primary B Pressure Data Channel: No 
+ Accumulator B Pressure Data Channel: No 
+ Degasser Pressure Data Channel: No 
+ [Gradient Table]
+  Time(min) Flow Rate %A %B Curve 
+ 1. Initial 0.300 95.0 5.0 Initial 
+ 2. 3.50 0.300 95.0 5.0 6 
+ Run Events: Yes 
+ Gradient Start (Relative to Injection): 0 uL
+ 2D Repeat: No 
+
+-- END PUMP --
+
+-- AUTOSAMPLER --
+
+Waters ACQUITY FTN AutoSampler 
+ Run Time: 1.00 min
+ Comment:  
+ Load Ahead: Disabled 
+ Loop Offline: Automatic min
+ Wash Solvent Name: 10%ACN-water 
+ Pre-Inject Wash Time: 0.0 sec
+ Post-Inject Wash Time: 6.0 sec
+ Purge Solvent Name: 10%ACN-water 
+ Dilution: Disabled 
+ Dilution Volume: 0 uL
+ Delay Time: 0 min
+ Dilution Needle Placement: Automatic mm
+ Target Column Temperature: 40.0 C
+ Column Temperature Alarm Band: Disabled 
+ Target Sample Temperature: 15.0 C
+ Sample Temperature Alarm Band: Disabled 
+ Syringe Draw Rate: Automatic 
+ Needle Placement: 1.5 mm
+ Pre-Aspirate Air Gap: Automatic 
+ Post-Aspirate Air Gap: Automatic 
+ Column Temperature Data Channel: No 
+ Room Temperature Data Channel: No 
+ Sample Temperature Data Channel: No 
+ Sample Organizer Temperature Data Channel: No 
+ Sample Pressure Data Channel: No 
+ Preheater Temperature Data Channel: No 
+ Seal Force Data Channel: No 
+ No Injection Mode Enabled: No 
+ Autoaddition Mix Stroke Cycles: Automatic 
+ Autoaddition Mix Stroke Volume: Automatic uL
+ Active Preheater: Use Console Configuration 
+ Run Events: No 
+
+
+Sample Run Injection Parameter
+
+Injection Volume (ul)   -   5.00
+-- END AUTOSAMPLER --
+
+----------------------------  oOo  -----------------------------
+
+
+End of experimental record.
+
+------------------- Waters ACQUITY FTN Postrun Report  ---------------
+
+
+
+ Software Version: 1.65.1929 
+ Firmware Version: 1.65.375 (Mar 26 2015) 
+ Checksum: 0x34728d7d 
+ Serial Number: A14SDI282G 
+ Sample Syringe Size: 100.0 
+ Extension Loop Size: 0.0 
+ Needle Size: 30.0 
+ Minimum Sample Temperature: 15.2 
+ Maximum Sample Temperature: 15.2 
+ Average Sample Temperature: 15.2 
+ Minimum Column Temperature: 40.0 
+ Maximum Column Temperature: 40.0 
+ Average Column Temperature: 40.0 
+
+----------------------------  oOo  -----------------------------
+
+
+
+
+
+------------------- Waters Acquity SDS Postrun Report  ---------------
+
+
+
+ IcsVersion: 1.65.2001 
+ FirmwareVersion: 1.65.273 (Feb 27 2015) 
+ Checksum: 0x3462a3f3 
+ SerialNumber: C14BUR030M 
+ Minimum System Pressure: 4002.6 
+ Maximum System Pressure: 4138.4 
+ Average System Pressure: 4130.7 
+ Minimum Degasser Pressure: 0.3 
+ Maximum Degasser Pressure: 0.3 
+ Average Degasser Pressure: 0.3 
+
+----------------------------  oOo  -----------------------------
+

@@ -1,0 +1,57 @@
+$$ Version: 01.00
+$$ Acquired Name: 20230331-2--AA-006
+$$ Acquired Date: 31-Mar-2023
+$$ Acquired Time: 15:30:12
+$$ Job Code: 20230331Hcys-2
+$$ Task Code: 
+$$ User Name: 
+$$ Instrument: XEVO-TQD#QCA1062
+$$ Conditions: 
+$$ Laboratory Name: 
+$$ Sample Description: W5
+$$ Solvent Delay: 0.0000
+$$ Submitter: 
+$$ SampleID: 
+$$ Bottle Number: 1:D,6
+$$ Plate Desc: 01TL,YX,LN,1: 8,2:12,3: 90.0,4: 90.0,5:  0.0,6:  0.0,7:O,8:O,9:1278.0,10:857.0,11:112.0,12: 85.0,13:143.0,14:113.0
+$$ Cal MS1 Static: -6.420255587902975e-1,1.001674688845465e0,-1.554292320095273e-6,8.580455755758781e-10,-1.745191305737617e-13,T0
+$$ Cal MS2 Static: -1.817173478658675e0,1.000112666722523e0,7.621014515456835e-7,-5.152592830344560e-10,1.107105122798012e-13,T0
+$$ Associated Datafile: 
+$$ Cal MS1 Static Params: 20,1974,0.00,5.00,15.0,15.0,0.5,Naics2,STATMS1
+$$ Cal MS1 Dynamic Params: 2,2048,20.4600,-1.00,15.0,15.0,0.5,Naics2,SCNMS1
+$$ Cal MS1 Fast Params: 2,2048,1.0230,-1.00,15.0,15.0,0.5,Naics2,FASTMS1
+$$ Cal MS2 Static Params: 20,1974,0.00,5.00,15.0,15.0,1.0,Naics2,STATMS2
+$$ Cal MS2 Dynamic Params: 2,2048,20.4600,-1.00,15.0,15.0,1.0,Naics2,SCNMS2
+$$ Cal MS2 Fast Params: 2,2048,0.2046,-1.00,15.0,15.0,1.0,Naics2,FASTMS2
+$$ Cal Time: 10:55
+$$ Cal Date: 09/28/22
+$$ Analog Channel 1 Offset: 0.000
+$$ Analog Channel 2 Offset: 0.000
+$$ Analog Channel 3 Offset: 0.000
+$$ Analog Channel 4 Offset: 0.000
+$$ Mux Stream: 0
+$$ Cal Temperature: 0.0000000
+$$ Inlet Method: E:\AA.PRO\ACQUDB\Hcys--20211027
+$$ Inlet Prerun Method: 
+$$ Inlet Postrun Method: 
+$$ Inlet Switch Method: 
+$$ HPLC Method: 
+$$ MS Method: E:\AA.PRO\ACQUDB\Hcys-20211015.EXP
+$$ Tune Method: E:\AA.pro\ACQUDB\Drug 30_20191210.IPR
+$$ FractionLynx Method: 
+$$ Spare1: 
+$$ Spare2: 
+$$ Spare3: 
+$$ Spare4: 
+$$ Spare5: 
+$$ Reinjections: 0
+$$ PIC MRM Function:  
+$$ PIC Scan Function: 0,0
+$$ ScanWave Func List: 
+$$ Calibration File: C:\MassLynx\IntelliStart\Results\Unit Resolution\Calibration_20220928.cal
+$$ Cal Function 1: 0.000000000000000e0,1.000000000000000e0,T0
+$$ Cal Function 2: 0.000000000000000e0,1.000000000000000e0,T0
+$$ Cal StdDev Function 1: 0.000000000000000e0
+$$ Cal StdDev Function 2: 0.000000000000000e0
+$$ Cal CoVar 1: 0.000000000000000e0,0.000000000000000e0,0.000000000000000e0
+$$ Cal CoVar 2: 0.000000000000000e0,0.000000000000000e0,0.000000000000000e0
